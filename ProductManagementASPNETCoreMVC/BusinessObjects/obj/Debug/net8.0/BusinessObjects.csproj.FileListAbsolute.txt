@@ -1,0 +1,14 @@
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\BusinessObjects\bin\Debug\net8.0\BusinessObjects.deps.json
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\BusinessObjects\bin\Debug\net8.0\BusinessObjects.runtimeconfig.json
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\BusinessObjects\bin\Debug\net8.0\BusinessObjects.dll
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\BusinessObjects\bin\Debug\net8.0\BusinessObjects.pdb
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.AssemblyReference.cache
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\BusinessObjects\obj\Debug\net8.0\BusinessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfoInputs.cache
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfo.cs
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.CoreCompileInputs.cache
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\BusinessObjects\obj\Debug\net8.0\BusinessObjects.dll
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\BusinessObjects\obj\Debug\net8.0\refint\BusinessObjects.dll
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\BusinessObjects\obj\Debug\net8.0\BusinessObjects.pdb
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\BusinessObjects\obj\Debug\net8.0\BusinessObjects.genruntimeconfig.cache
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\BusinessObjects\obj\Debug\net8.0\ref\BusinessObjects.dll

@@ -1,0 +1,17 @@
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\Repositories.deps.json
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\Repositories.dll
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\Repositories.pdb
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\BusinessObjects.dll
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\DataAccessObjects.dll
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\BusinessObjects.pdb
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\Repositories\bin\Debug\net8.0\DataAccessObjects.pdb
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.csproj.AssemblyReference.cache
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.GeneratedMSBuildEditorConfig.editorconfig
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfoInputs.cache
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfo.cs
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.csproj.CoreCompileInputs.cache
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Reposito.787EC4B2.Up2Date
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.dll
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\refint\Repositories.dll
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\Repositories.pdb
+D:\Kỳ 8\PRN232\Lab1\ProductManagementASPNETCoreMVC\Repositories\obj\Debug\net8.0\ref\Repositories.dll
